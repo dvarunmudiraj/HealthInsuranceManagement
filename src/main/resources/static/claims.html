@@ -8,11 +8,46 @@
   <link rel="stylesheet" href="css/table.css">
 </head>
 <body>
-  <header class="navbar"><div class="wrap"><div class="brand">HIMS</div><div><a class="btn" href="submit-claim.html">Submit Claim</a></div></div></header>
+  
+  <header class="navbar-premium">
+    <div class="nav-container">
+        
+        <div class="nav-left">
+            <a href="index.html" class="nav-logo">HIMS</a>
+        </div>
+
+        <nav class="nav-links">
+            <a href="user-dashboard.html">Dashboard</a>
+            <a href="policies.html">Policies</a>
+            <a href="claims.html">Claims</a>
+            <a href="payments.html">Payments</a>
+            <a href="support.html">Support</a>
+            <a href="profile.html">Profile</a>
+            <button class="logout-btn" onclick="logout()">Logout</button>
+        </nav>
+
+        <!-- Mobile Icon -->
+        <div class="nav-toggle" onclick="toggleMenu()">☰</div>
+
+    </div>
+</header>
   <div class="container">
     <h2 class="h1">Claims</h2>
     <div id="claimsList" style="margin-top:18px"></div>
   </div>
   <script src="js/claims.js"></script>
+<script>
+function toggleMenu() {
+  document.querySelector('.nav-links').classList.toggle('show');
+}
+
+async function logout() {
+  await fetch('/api/auth/logout', {
+    method: 'POST',
+    credentials: 'include'
+  });
+  window.location.href = 'login.html';
+}
+</script>
 </body>
 </html>
