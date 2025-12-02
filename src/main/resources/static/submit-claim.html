@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <title>Submit Claim - HIMS</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/forms.css">
+</head>
+<body>
+  <header class="navbar"><div class="wrap"><div class="brand">HIMS</div><div><a class="btn" href="claims.html">Back</a></div></div></header>
+  <div class="container">
+    <h2 class="h1">Submit a Claim</h2>
+    <div class="form-card" style="margin-top:16px">
+      <form onsubmit="return submitClaim(event)">
+        <div class="form-row">
+          <div class="col">
+            <label>Policy</label>
+            <select id="claimPolicy" required><option value="">Select</option></select>
+          </div>
+          <div class="col">
+            <label>Claim Amount</label>
+            <input id="claimAmount" type="number" required />
+          </div>
+        </div>
+        <div style="margin-top:12px">
+          <label>Claim Date</label>
+          <input id="claimDate" type="date" required />
+        </div>
+        <div style="margin-top:12px">
+          <label>Doctor ID (optional)</label>
+          <input id="doctorId" type="text" />
+        </div>
+        <div style="margin-top:16px">
+          <button class="btn btn-primary" type="submit">Submit Claim</button>
+        </div>
+      </form>
+    </div>
+  </div>
+  <script src="js/claims.js"></script>
+</body>
+</html>

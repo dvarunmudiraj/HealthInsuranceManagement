@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Login - HIMS</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/auth.css">
+</head>
+<body>
+  <main class="auth-page">
+    <div class="auth-card">
+      <div class="auth-left">
+        <h1>Welcome Back</h1>
+        <p class="muted">Sign in to manage your policies, claims and payments.</p>
+
+        <form id="loginForm" onsubmit="return loginHandler(event)">
+          <label for="username">Username</label>
+          <input id="username" name="username" type="text" required />
+
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" required />
+
+          <div class="auth-actions">
+            <button type="submit" class="btn btn-primary">Login</button>
+            <a class="small-link" href="register.html">Create Account</a>
+          </div>
+
+          <div id="loginMessage" class="message"></div>
+        </form>
+      </div>
+
+      <div class="auth-right">
+        <img src="images/login.png" alt="login illustration" />
+        <p class="hero-quote">Your Health, Our Priority</p>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/auth.js"></script>
+</body>
+</html>

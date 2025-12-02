@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Register - HIMS</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/auth.css">
+</head>
+<body>
+  <main class="auth-page">
+    <div class="auth-card">
+      <div class="auth-left">
+        <h1>Create Account</h1>
+        <p class="muted">Register as a customer to start using the Health Insurance Management System.</p>
+
+        <form id="registerForm" onsubmit="return registerHandler(event)">
+          <label for="r-username">Username</label>
+          <input id="r-username" name="username" type="text" required />
+
+          <label for="r-email">Email</label>
+          <input id="r-email" name="email" type="email" required />
+
+          <label for="r-password">Password</label>
+          <input id="r-password" name="password" type="password" minlength="6" required />
+
+          <label for="r-confirm">Confirm Password</label>
+          <input id="r-confirm" type="password" minlength="6" required />
+
+          <div class="auth-actions">
+            <button type="submit" class="btn btn-primary">Register</button>
+            <a class="small-link" href="login.html">Already have an account?</a>
+          </div>
+
+          <div id="registerMessage" class="message"></div>
+        </form>
+
+      </div>
+
+      <div class="auth-right">
+        <img src="images/register.png" alt="register illustration" />
+        <p class="hero-quote">Join and protect what matters most.</p>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/auth.js"></script>
+</body>
+</html>

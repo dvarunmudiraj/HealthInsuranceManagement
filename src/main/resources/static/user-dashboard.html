@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>User Dashboard - HIMS</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="stylesheet" href="css/global.css">
+    <style>
+        body {
+            background: #f4f7fc;
+        }
+
+        .navbar {
+            background: white;
+            padding: 15px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0px 4px 12px rgba(0,0,0,0.08);
+        }
+        .navbar h2 {
+            margin: 0;
+            color: #0a74ff;
+            font-weight: 700;
+        }
+        .logout-btn {
+            padding: 8px 16px;
+            background: #ff5d5d;
+            color: white;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: 0.25s;
+        }
+        .logout-btn:hover {
+            background: #ff3b3b;
+        }
+
+        .container {
+            width: 85%;
+            margin: auto;
+            margin-top: 40px;
+        }
+
+        .welcome-box {
+            background: linear-gradient(135deg, #0a74ff, #60a5fa);
+            color: white;
+            padding: 40px;
+            border-radius: 16px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .welcome-box h1 {
+            margin: 0;
+            font-size: 2.4rem;
+            font-weight: 700;
+        }
+        .welcome-box p {
+            font-size: 1.2rem;
+        }
+        .welcome-box img {
+            width: 260px;
+        }
+
+        .kpi-grid {
+            margin-top: 40px;
+            display: flex;
+            justify-content: space-between;
+        }
+        .kpi-card {
+            width: 23%;
+            background: white;
+            padding: 25px 20px;
+            border-radius: 14px;
+            box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+        }
+        .kpi-card h3 {
+            margin: 0;
+            font-size: 32px;
+            color: #0a74ff;
+        }
+        .kpi-card p {
+            color: #4e5e73;
+        }
+
+        .quick-links {
+            margin-top: 50px;
+        }
+        .quick-links h2 {
+            margin-bottom: 25px;
+        }
+        .quick-grid {
+            display: flex;
+            justify-content: space-between;
+        }
+        .quick-card {
+            width: 23%;
+            background: white;
+            padding: 25px;
+            border-radius: 14px;
+            box-shadow: 0px 4px 12px rgba(0,0,0,0.08);
+            text-align: center;
+            cursor: pointer;
+            transition: 0.25s;
+        }
+        .quick-card:hover {
+            transform: translateY(-6px);
+        }
+        .quick-card img {
+            width: 70px;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <div class="navbar">
+        <h2>HIMS User Portal</h2>
+        <div onclick="logout()" class="logout-btn">Logout</div>
+    </div>
+
+    <div class="container">
+
+        <!-- WELCOME SECTION -->
+        <div class="welcome-box">
+            <div>
+                <h1 id="welcomeUser">Welcome!</h1>
+                <p>Manage your policies, claims and payments here.</p>
+            </div>
+            <img src="images/dashboard.png" alt="dashboard">
+        </div>
+
+        <!-- KPI CARDS -->
+        <div class="kpi-grid">
+            <div class="kpi-card">
+                <h3 id="kpiPolicies">0</h3>
+                <p>Active Policies</p>
+            </div>
+
+            <div class="kpi-card">
+                <h3 id="kpiClaims">0</h3>
+                <p>Submitted Claims</p>
+            </div>
+
+            <div class="kpi-card">
+                <h3 id="kpiPayments">0</h3>
+                <p>Total Payments</p>
+            </div>
+
+            <div class="kpi-card">
+                <h3 id="kpiTickets">0</h3>
+                <p>Support Tickets</p>
+            </div>
+        </div>
+
+        <!-- QUICK LINKS -->
+        <div class="quick-links">
+            <h2>Quick Actions</h2>
+            <div class="quick-grid">
+
+                <div class="quick-card" onclick="window.location.href='policies.html'">
+                    <img src="images/policy.png">
+                    <h3>View Policies</h3>
+                </div>
+
+                <div class="quick-card" onclick="window.location.href='claims.html'">
+                    <img src="images/claim.png">
+                    <h3>View Claims</h3>
+                </div>
+
+                <div class="quick-card" onclick="window.location.href='submit-claim.html'">
+                    <img src="images/submit.png">
+                    <h3>Submit Claim</h3>
+                </div>
+
+                <div class="quick-card" onclick="window.location.href='payments.html'">
+                    <img src="images/payment.png">
+                    <h3>Make Payment</h3>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+    <script src="js/dashboard.js"></script>
+</body>
+</html>

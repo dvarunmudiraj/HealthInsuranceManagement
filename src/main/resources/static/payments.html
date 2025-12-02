@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <title>Payments - HIMS</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/forms.css">
+</head>
+<body>
+  <header class="navbar"><div class="wrap"><div class="brand">HIMS</div><div><a class="btn" href="payment-history.html">History</a></div></div></header>
+  <div class="container">
+    <h2 class="h1">Make Payment</h2>
+    <div class="form-card" style="margin-top:16px">
+      <form onsubmit="return makePayment(event)">
+        <div class="form-row">
+          <div class="col">
+            <label>Policy</label>
+            <select id="payPolicy" required><option value="">Select</option></select>
+          </div>
+          <div class="col">
+            <label>Amount (₹)</label>
+            <input id="payAmount" type="number" required/>
+          </div>
+        </div>
+        <div style="margin-top:12px">
+          <label>Card Number</label>
+          <input type="text" placeholder="1234 5678 9012 3456" required/>
+        </div>
+        <div style="margin-top:12px">
+          <button class="btn btn-primary">Pay Now</button>
+        </div>
+      </form>
+    </div>
+  </div>
+  <script src="js/payments.js"></script>
+</body>
+</html>

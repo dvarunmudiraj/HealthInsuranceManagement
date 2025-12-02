@@ -1,0 +1,8 @@
+/* forms.css - forms helper */
+.form-card{background:white; padding:18px; border-radius:12px; box-shadow:var(--shadow)}
+.form-row{display:flex; gap:12px}
+.form-row .col{flex:1}
+label{display:block; font-size:13px; color:#2b3b56}
+input,select,textarea{width:100%; padding:10px 12px; border-radius:8px; border:1px solid #e6eef7}
+textarea{min-height:120px}
+@media (max-width:900px){.form-row{flex-direction:column}}

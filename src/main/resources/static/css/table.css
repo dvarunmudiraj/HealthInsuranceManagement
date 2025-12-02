@@ -1,0 +1,6 @@
+/* table.css - table styles */
+.table-card{background:white; padding:18px; border-radius:12px; box-shadow:var(--shadow)}
+.table-card table{width:100%; border-collapse:collapse}
+.table-card th{background:#f3f7ff; padding:12px; text-align:left; color:#123}
+.table-card td{padding:12px; border-bottom:1px solid #eef2f8}
+.table-actions button{margin-right:8px}
